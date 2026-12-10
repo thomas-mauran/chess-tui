@@ -40,7 +40,7 @@ rodio = { version = "0.23", optional = true }
 rand = "0.10.1"
 throbber-widgets-tui = "0.11.0"
 tachyonfx = "0.25.0"
-ratatui-image = { version = "11.0.6", default-features = false, features = ["crossterm"] }
+ratatui-image = { version = "12.0.0", default-features = false, features = ["crossterm"] }
 image = { version = "0.25", default-features = false, features = ["png"] }
 
 [dev-dependencies]
